@@ -2,6 +2,6 @@
 
 **Placeholder.** Hier komt de way of working van de showcase Ideal. Er is nog geen code.
 
-Hoort bij [sk-ideal](https://github.com/fcd-labs/sk-ideal). Meer over deze showcase: https://fcd-labs.github.io/fcd/showcases/ideal/
+Het product: ShowKitchen, met één repository per deelproduct voor alle showcases, zoals [sk-bestellen](https://github.com/fcd-labs/sk-bestellen). De declaratieve bestanden komen als kopie uit [fcd](https://github.com/fcd-labs/fcd/tree/main/fcd). Meer over deze showcase: https://fcd-labs.github.io/fcd/showcases/ideal/
 
 Licentie: [MIT](LICENSE).
